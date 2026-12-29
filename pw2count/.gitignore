@@ -1,0 +1,9 @@
+# files that the programs create
+libpathwidth.so
+__pycache__/
+
+# source of the paper, see README.md
+pw2count_arXiv.tex
+
+# macOS
+.DS_Store

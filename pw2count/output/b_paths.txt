@@ -1,0 +1,2 @@
+53814 non-trivial bulbs with at most 7 non-pole vertices; 10936 of them have more than one optimal cycle
+OK: the dynamic program finds the same cycles as the search through all cycles

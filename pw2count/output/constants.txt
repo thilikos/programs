@@ -1,0 +1,49 @@
+labeled case
+    xi                                 0.567143290409784      paper: 0.567143
+    1/xi                               1.7632228343519        paper: 1.76322
+    xi/2                               0.283571645204892      paper: 0.283572
+    rho_B                              0.192568125335557      paper: 0.192568
+    1/rho_B                            5.19296741481728       paper: 5.192967
+    h'(rho_B)                          -6.37451879942344      paper: -6.3745
+    c_B                                0.378740018807303      paper: 0.378740
+    rho_D                              0.175908091680373      paper: 0.175908
+    gamma = 1/rho_D                    5.68478681365613       paper: 5.684787
+unlabeled case
+    2 - sqrt(3)                        0.267949192431123      paper: 0.267949
+    zero of h_u                        0.186781273175353      paper: 0.186781
+    zero of h_u                        0.656362665356003      paper: 0.656363
+    zero of h_u                        8.15685606146864       paper: 8.156856
+    |zero of 1-x-3x^2+x^3|             0.460811127189111      paper: 0.460811
+    |zero of 1-x-3x^2+x^3|             0.675130870566646      paper: 0.675131
+    |zero of 1-x-3x^2+x^3|             3.21431974337754       paper: 3.214320
+    1/rho_(B_u)                        5.35385578543083       paper: 5.353856
+    h_u'(rho_(B_u))                    -3.74259881487066      paper: -3.7426
+    c_(B_u)                            0.39924682414653       paper: 0.399247
+    rho_(D_u)                          0.169951568193195      paper: 0.169952
+    gamma_u = 1/rho_(D_u)              5.88402925981379       paper: 5.884029
+    rho_(B_u)^2                        0.0348872440090059     paper: 0.034887
+limit laws, labeled case
+    edges, mean                        1.51162432366902       paper: 1.5116
+    edges, variance                    0.233734337772529      paper: 0.2337
+    bulbs, mean                        0.0862000936637515     paper: 0.0862
+    bulbs, variance                    0.0837821847919795     paper: 0.0838
+    non-trivial bulbs, mean            0.0664300345820683     paper: 0.0664
+    non-trivial bulbs, variance        0.0383558775304453     paper: 0.0384
+    edges of a bulb, mean              1.5641968940046        paper: 1.5642
+    edges of a bulb, variance          0.221610292211413      paper: 0.2216
+limit laws, unlabeled case
+    edges, mean                        1.50785323384892       paper: 1.5079
+    edges, variance                    0.248196461936974      paper: 0.2482
+    bulbs, mean                        0.0881188317692281     paper: 0.0881
+    bulbs, variance                    0.0832769916261572     paper: 0.0833
+    non-trivial bulbs, mean            0.0678698498763092     paper: 0.0679
+    non-trivial bulbs, variance        0.0381381161702218     paper: 0.0381
+    edges of a bulb, mean              1.56136951408853       paper: 1.5614
+    edges of a bulb, variance          0.239995799538506      paper: 0.2400
+sqrt(n) |f_n/phi_n(alpha) - 1|, for f_n = [z^n] exp(alpha/(1-z)):
+    alpha = 1.0            n = 10, 100, 1000, 4000:  0.13754  0.1146  0.10746  0.10581
+    alpha = (1.0 + 0.5j)   n = 10, 100, 1000, 4000:  0.16095  0.14755  0.14376  0.14291
+    alpha = (0.8 - 0.3j)   n = 10, 100, 1000, 4000:  0.18598  0.16737  0.16179  0.16052
+    alpha = (-0.5 + 1.0j)  n = 10, 100, 1000, 4000:  0.22172  0.24144  0.24676  0.24799
+    alpha = 0.05           n = 10, 100, 1000, 4000:  1.1013  0.91525  0.85752  0.84722
+OK: all values agree with the values stated in the paper

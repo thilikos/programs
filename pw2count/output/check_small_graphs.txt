@@ -1,0 +1,21 @@
+ 2 vertices:      1 graphs checked,      1 with at most 2 vertices
+ 3 vertices:      2 graphs checked,      3 with at most 3 vertices
+ 4 vertices:      5 graphs checked,      8 with at most 4 vertices
+ 5 vertices:     15 graphs checked,     23 with at most 5 vertices
+ 6 vertices:     55 graphs checked,     78 with at most 6 vertices
+ 7 vertices:    234 graphs checked,    312 with at most 7 vertices
+ 8 vertices:   1140 graphs checked,   1452 with at most 8 vertices
+ 9 vertices:   6047 graphs checked,   7499 with at most 9 vertices
+10 vertices:  33779 graphs checked,  41278 with at most 10 vertices
+   40062  enhancements of one block
+   12882  enhancements of two blocks
+    1884  extremal attachments that are not trivial
+    3853  graphs with a bulb
+   37425  graphs without bulbs
+   17641  graphs without bulbs that are stems
+   18726  graphs without bulbs, Case 1
+    1058  graphs without bulbs, Case 2
+    4725  internal blocks
+   38794  members that contain the block of a bulb
+      10  weak internal blocks
+OK: all statements hold

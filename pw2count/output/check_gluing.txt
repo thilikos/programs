@@ -1,0 +1,7 @@
+abstract bulbs:                              1629 isomorphism classes, with 2 to 7 vertices
+abstract stems:                               128 isomorphism classes, with 1 to 6 vertices
+abstract ends, a caterpillar:                  14 isomorphism classes, with 6 to 8 vertices
+abstract ends, another tree:                   15 isomorphism classes, with 7 to 8 vertices
+abstract ends, a graph with a cycle:         4975 isomorphism classes, with 3 to 8 vertices
+the 5954 ends of the random graphs: 1543 times a caterpillar, 2020 times another tree, 2391 times a graph with a cycle
+OK: 2977 random graphs, each with pathwidth at most two and with exactly the given bulbs, stems, and ends

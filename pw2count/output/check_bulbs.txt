@@ -1,0 +1,11 @@
+0 non-pole vertices:      1 isomorphism classes,         1 labeled abstract bulbs;  0 cases   (0.2 s)
+1 non-pole vertices:      1 isomorphism classes,         1 labeled abstract bulbs;  1 cases   (0.2 s)
+2 non-pole vertices:      7 isomorphism classes,        11 labeled abstract bulbs;  4 cases   (0.2 s)
+3 non-pole vertices:     38 isomorphism classes,       197 labeled abstract bulbs; 13 cases   (0.3 s)
+4 non-pole vertices:    230 isomorphism classes,      4690 labeled abstract bulbs; 28 cases   (0.3 s)
+5 non-pole vertices:   1352 isomorphism classes,    135487 labeled abstract bulbs; 44 cases   (0.4 s)
+6 non-pole vertices:   7833 isomorphism classes,   4559792 labeled abstract bulbs; 63 cases   (0.8 s)
+7 non-pole vertices:  44353 isomorphism classes, 174760861 labeled abstract bulbs; 77 cases   (5.0 s)
+non-trivial abstract bulbs: 53814 isomorphism classes
+cases with at least one of these bulbs: 63 of the 68 cases of Case I, 14 of the 14 cases of Case II
+OK: all numbers agree with the generating functions, and all statements hold

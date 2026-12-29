@@ -1,0 +1,4 @@
+3000 random graphs with a path decomposition into triangles: the construction gives a model   (0.2 s)
+3000 random graphs of pathwidth at most two: the construction gives a model   (0.7 s)
+the 2-caterpillar with 40 vertices is a minor of L_r if and only if r >= 39   (0.7 s)
+OK

@@ -1,0 +1,5 @@
+obstructions.txt       111 lines   equal to the paper
+two_caterpillar.txt      2 lines   equal to the paper
+cases.txt               85 lines   equal to the paper
+closed_forms.txt        14 lines   equal to the paper
+OK: the files of data/ contain the data of the paper

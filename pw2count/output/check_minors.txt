@@ -1,0 +1,45 @@
+test of the method on 200 random graphs, 37 of them with an obstruction as a minor: OK
+The implant on a vertex x that is not a base is a lock: the types (P), (L), (C), and (U) of the two sides of x.
+    (P), (P)                             H^triangle has 13 vertices and 15 edges and contains 13-3-4
+    (P), (L)                             H^triangle has 13 vertices and 15 edges and contains 13-3-3
+    (L), (P)                             H^triangle has 13 vertices and 15 edges and contains 13-3-3
+    (L), (L)                             H^triangle has 13 vertices and 15 edges and contains 13-3-2
+    (P), (C)                             H^triangle has 13 vertices and 16 edges and contains 12-3-1
+    (C), (P)                             H^triangle has 13 vertices and 16 edges and contains 12-3-1
+    (P), (U)                             H^triangle has 12 vertices and 15 edges and contains 12-3-1
+    (U), (P)                             H^triangle has 12 vertices and 15 edges and contains 12-3-1
+    (L), (C)                             H^triangle has 13 vertices and 16 edges and contains 12-3-1
+    (C), (L)                             H^triangle has 13 vertices and 16 edges and contains 12-3-1
+    (L), (U)                             H^triangle has 12 vertices and 15 edges and contains 12-3-1
+    (U), (L)                             H^triangle has 12 vertices and 15 edges and contains 12-3-1
+    (C), (C)                             H^triangle has 12 vertices and 16 edges and contains 8-3-1
+    (C), (U)                             H^triangle has 12 vertices and 16 edges and contains 8-2-4
+    (U), (C)                             H^triangle has 12 vertices and 16 edges and contains 8-2-4
+The implant on a vertex that is not a colliding base is a rooted caterpillar.
+    (D2)                                 H^triangle has 13 vertices and 15 edges and contains 13-3-6
+    (DL)                                 H^triangle has 13 vertices and 15 edges and contains 13-3-5
+    (DC)                                 H^triangle has 13 vertices and 16 edges and contains 12-3-1
+    (U)                                  H^triangle has 12 vertices and 15 edges and contains 12-3-1
+Pencils and strong doors on both B-paths at the same pole.
+    (T), (T)                             H^triangle has 10 vertices and 14 edges and contains 8-3-1
+    (T), (D2)                            H^triangle has 13 vertices and 16 edges and contains 11-2-2
+    (T), (DL)                            H^triangle has 13 vertices and 16 edges and contains 11-2-1
+    (D2), (D2)                           H^triangle has 16 vertices and 18 edges and contains 15-1-3
+    (D2), (DL)                           H^triangle has 16 vertices and 18 edges and contains 15-1-2
+    (DL), (DL)                           H^triangle has 16 vertices and 18 edges and contains 15-1-1
+    (DC), (T) and the edge from x to q   H^triangle has 12 vertices and 16 edges and contains 8-3-1
+    (DC), (D2) and the edge from x to q  H^triangle has 15 vertices and 18 edges and contains 14-2-5
+    (DC), (DL) and the edge from x to q  H^triangle has 15 vertices and 18 edges and contains 14-2-4
+    (DC), (DC) and the edge from x to x  H^triangle has 14 vertices and 17 edges and contains 11-2-1
+Pencils and strong doors on the up-path at both poles.
+    (TT), (C)                            H^triangle has 10 vertices and 15 edges and contains 6-4-1
+    (TD), (C)                            H^triangle has 12 vertices and 16 edges and contains 8-3-1
+    (Y), (C)                             H^triangle has 12 vertices and 15 edges and contains 12-4-1
+    (TT), (S)                            H^triangle has 12 vertices and 16 edges and contains 8-3-1
+    (TD), (S)                            H^triangle has 14 vertices and 17 edges and contains 11-2-1
+    (Y), (S)                             H^triangle has 14 vertices and 16 edges and contains 14-3-2
+The implants of a 3-bulb are rooted caterpillars.
+    (Y), (C)                             H^triangle has 12 vertices and 15 edges and contains 12-4-1
+all 36 statements hold
+Example at the end of Section 4: the graph obtained from B by adding a triangle at each pole has pathwidth three
+OK

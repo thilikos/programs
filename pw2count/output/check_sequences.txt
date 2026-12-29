@@ -1,0 +1,4 @@
+191305 sequences, k <= 8; each 2-graph has exactly one decomposition   (11.4 s)
+labeled 2-graphs with 2, ..., 9 vertices: 2 24 444 11780 405180 16728138 791571760 41829818472
+isomorphism classes of 2-graphs with 2, ..., 9 vertices: 1 4 22 122 722 4345 26386 159703
+OK: all numbers agree with the generating functions, for all k, all n, and all numbers of edges
