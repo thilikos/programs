@@ -134,9 +134,9 @@ We call $`g(B)`$ the *gap* of $`B`$.
 **Theorem 1.** Let $`F`$ be a connected graph with blocks $`B_1,\dots,B_t`$, where $`t\ge1`$, let $`W=w(B_1)+\dots+w(B_t)`$, and let $`g=\min_i g(B_i)`$. Then
 
 - $`F\in\mathcal F^{>}_{r}`$ if and only if $`W>r`$ and $`W-g\le r`$;
-- $`F\in\mathcal F^{\geq}_{r}`$ if and only if $`W\ge r`$ and $`W-g<r`$.
+- $`F\in\mathcal F^{\geq}_{r}`$ if and only if $`W\ge r`$ and $`W-g\lt r`$.
 
-*Proof.* We prove the first statement. The proof of the second statement is the same, with $`\geq r`$ and $`<r`$ in the place of $`>r`$ and $`\leq r`$. A graph has a component whose density is at least the density of the graph. So $`F\in\mathcal F^{>}_{r}`$ if and only if $`w(F)>r`$ and every connected proper minor $`H`$ of $`F`$ satisfies $`w(H)\le r`$. By definition, $`w(F)=W`$.
+*Proof.* We prove the first statement. The proof of the second statement is the same, with $`\geq r`$ and $`\lt r`$ in the place of $`>r`$ and $`\leq r`$. A graph has a component whose density is at least the density of the graph. So $`F\in\mathcal F^{>}_{r}`$ if and only if $`w(F)>r`$ and every connected proper minor $`H`$ of $`F`$ satisfies $`w(H)\le r`$. By definition, $`w(F)=W`$.
 
 *(a) There is a connected proper minor $`H`$ of $`F`$ with $`w(H)=W-g`$.* Choose $`i`$ with $`g(B_i)=g`$, and let $`H_i`$ be a connected proper minor of $`B_i`$ with $`w(H_i)=w(B_i)-g`$. As $`B_i`$ is connected, $`H_i`$ has a model in $`B_i`$ whose branch sets cover all vertices of $`B_i`$. So $`H_i`$ is obtained from $`B_i`$ by contractions and deletions of edges only. The same operations in $`F`$ change only the block $`B_i`$, and every other block of $`F`$ has at most one vertex in common with $`B_i`$. So the result $`H`$ is connected, and $`w(H)=W-w(B_i)+w(H_i)=W-g`$.
 
@@ -144,9 +144,9 @@ We call $`g(B)`$ the *gap* of $`B`$.
 
 Suppose that $`F\in\mathcal F^{>}_{r}`$. Then $`W>r`$, and $`W-g\le r`$ by (a). Conversely, suppose that $`W>r`$ and $`W-g\le r`$. Then $`g>0`$, so (b) applies, and every connected proper minor $`H`$ of $`F`$ satisfies $`w(H)\le W-g\le r`$. Hence, $`F\in\mathcal F^{>}_{r}`$. ∎
 
-For a block $`B`$ with $`n`$ vertices and $`m`$ edges, let $`M_k`$ be the maximum number of edges of a connected proper minor of $`B`$ with $`k`$ vertices, for $`1\le k\le n`$. For $`B=K_2`$, we set $`M_2=0`$, because $`K_2`$ has no connected proper minor with two vertices. The numbers $`M_1,\dots,M_n`$ determine $`g(B)`$ for every $`r`$. We say that $`B`$ is *critical* for $`r`$ if $`g(B)>0`$ and every connected proper minor $`H`$ of $`B`$ satisfies $`w(H)\le r`$. By Theorem 1, every block of a graph in $`\mathcal F^{>}_{r}\cup\mathcal F^{\geq}_{r}`$ is critical for $`r`$. For $`\mathcal F^{\geq}_{r}`$, we even have $`w(H)<r`$ for every connected proper minor $`H`$ of the block. The block $`B`$ is critical for $`r`$ if and only if
+For a block $`B`$ with $`n`$ vertices and $`m`$ edges, let $`M_k`$ be the maximum number of edges of a connected proper minor of $`B`$ with $`k`$ vertices, for $`1\le k\le n`$. For $`B=K_2`$, we set $`M_2=0`$, because $`K_2`$ has no connected proper minor with two vertices. The numbers $`M_1,\dots,M_n`$ determine $`g(B)`$ for every $`r`$. We say that $`B`$ is *critical* for $`r`$ if $`g(B)>0`$ and every connected proper minor $`H`$ of $`B`$ satisfies $`w(H)\le r`$. By Theorem 1, every block of a graph in $`\mathcal F^{>}_{r}\cup\mathcal F^{\geq}_{r}`$ is critical for $`r`$. For $`\mathcal F^{\geq}_{r}`$, we even have $`w(H)\lt r`$ for every connected proper minor $`H`$ of the block. The block $`B`$ is critical for $`r`$ if and only if
 ```math
-\max_{k}\frac{M_k}{k}\le r<\min_{k<n}\frac{m-M_k}{n-k}.
+\max_{k}\frac{M_k}{k}\le r<\min_{k\lt n}\frac{m-M_k}{n-k}.
 ```
 
 If $`r<1`$, then the only critical blocks are $`K_2`$ and $`K_3`$. Indeed, a 2-connected graph other than $`K_3`$ has $`K_3`$ as a proper minor, and $`w(K_3)=3-2r>r`$.
@@ -157,7 +157,7 @@ In this section, $`1\le r<2`$, and $`B`$ is a critical block with $`n\ge3`$ vert
 ```math
 \text{(1)}\quad \varepsilon\,n(H)\le 3-C(H),\qquad\qquad \text{(2)}\quad C(H)-C(B)<\varepsilon\,(n-n(H)).
 ```
-Inequality (1) means $`w(H)\le r`$, and inequality (2) means $`w(H)<w(B)`$.
+Inequality (1) means $`w(H)\le r`$, and inequality (2) means $`w(H)\lt w(B)`$.
 
 **Lemma 1.** Every edge of $`B`$ lies in a triangle.
 
@@ -219,7 +219,7 @@ We apply the claim to $`K=V(B)`$. As $`B`$ is not a 2-tree, $`s=s(V(B))\ge3`$. L
 
 (4) $`\varepsilon(|Q|-1)>1`$ and $`\varepsilon(n-|Q|+1)\le2`$.
 
-Suppose that $`s\ge5`$. Then three pieces $`Q_1`$, $`Q_2`$, and $`Q_3`$ satisfy (4). As two pieces have at most one common vertex, $`n\ge|Q_1|+|Q_2|+|Q_3|-3`$. So $`\varepsilon(n-|Q_1|+1)\ge\varepsilon(|Q_2|-1)+\varepsilon(|Q_3|-1)>2`$, a contradiction to (4). Hence, $`s=3`$, and $`B`$ has the structure in the lemma, with $`n=|L|+|P|+|P'|-3`$ and $`\tau(P)=\tau(P')=0`$. The inequalities of the lemma are (4) for $`Q=P`$ and for $`Q=P'`$. If $`B`$ is a block of a graph in $`\mathcal F^{\geq}_{r}`$, then $`w(H)<r`$ in the place of $`w(H)\leq r`$, so inequality (1) is strict. ∎
+Suppose that $`s\ge5`$. Then three pieces $`Q_1`$, $`Q_2`$, and $`Q_3`$ satisfy (4). As two pieces have at most one common vertex, $`n\ge|Q_1|+|Q_2|+|Q_3|-3`$. So $`\varepsilon(n-|Q_1|+1)\ge\varepsilon(|Q_2|-1)+\varepsilon(|Q_3|-1)>2`$, a contradiction to (4). Hence, $`s=3`$, and $`B`$ has the structure in the lemma, with $`n=|L|+|P|+|P'|-3`$ and $`\tau(P)=\tau(P')=0`$. The inequalities of the lemma are (4) for $`Q=P`$ and for $`Q=P'`$. If $`B`$ is a block of a graph in $`\mathcal F^{\geq}_{r}`$, then $`w(H)\lt r`$ in the place of $`w(H)\leq r`$, so inequality (1) is strict. ∎
 
 Let $`S(l,p,q)`$ be the set of the graphs with the structure of Lemma 5 and with $`|L|=l`$, $`|P|=p`$, and $`|P'|=q`$, where $`p\leq q`$.
 
@@ -227,7 +227,7 @@ Let $`S(l,p,q)`$ be the set of the graphs with the structure of Lemma 5 and with
 
 *Proof.* Suppose that $`B\neq K_2`$. By Lemma 3, $`C(B)\geq0`$.
 
-*Case 1: $`C(B)=0`$.* By Lemma 5, $`B`$ is a 2-tree or $`B\in S(l,p,q)`$. Let $`B\in S(l,p,q)`$, and let $`z=1/\varepsilon`$. As $`x`$ and $`y`$ are not adjacent, $`l\ge4`$. The inequalities of Lemma 5 are $`p-1>z`$, $`q-1>z`$, $`(l-1)+(p-1)\le2z`$, and $`(l-1)+(q-1)\le2z`$. So $`l-1<z`$, and hence $`z>3`$. If $`r<9/5`$, then $`z<5`$. For $`l=4`$ we obtain $`z<p-1\le q-1\le 2z-3`$. This gives $`(p,q)=(5,5)`$ for $`7/2\le z<4`$, that is, for $`12/7\leq r<7/4`$; $`(p,q)=(6,6)`$ for $`4\le z<5`$, that is, for $`r\geq7/4`$; and also $`(6,7)`$ and $`(7,7)`$ for $`9/2\le z<5`$, that is, for $`r\geq16/9`$. For $`l=5`$ we obtain $`z<p-1\le q-1\le2z-4`$, which gives $`(6,6)`$ for $`9/2\le z<5`$. For $`l\ge6`$ we obtain $`z>5`$, a contradiction. If $`r=9/5`$, then $`z=5`$, and the inequalities $`(l-1)+(p-1)<10`$ and $`(l-1)+(q-1)<10`$ are strict. The inequality $`p-1>5`$ gives $`p\geq7`$ and $`q\geq7`$, so $`(l,p,q)=(4,7,7)`$.
+*Case 1: $`C(B)=0`$.* By Lemma 5, $`B`$ is a 2-tree or $`B\in S(l,p,q)`$. Let $`B\in S(l,p,q)`$, and let $`z=1/\varepsilon`$. As $`x`$ and $`y`$ are not adjacent, $`l\ge4`$. The inequalities of Lemma 5 are $`p-1>z`$, $`q-1>z`$, $`(l-1)+(p-1)\le2z`$, and $`(l-1)+(q-1)\le2z`$. So $`l-1\lt z`$, and hence $`z>3`$. If $`r<9/5`$, then $`z<5`$. For $`l=4`$ we obtain $`z\lt p-1\le q-1\le 2z-3`$. This gives $`(p,q)=(5,5)`$ for $`7/2\le z<4`$, that is, for $`12/7\leq r<7/4`$; $`(p,q)=(6,6)`$ for $`4\le z<5`$, that is, for $`r\geq7/4`$; and also $`(6,7)`$ and $`(7,7)`$ for $`9/2\le z<5`$, that is, for $`r\geq16/9`$. For $`l=5`$ we obtain $`z\lt p-1\le q-1\le2z-4`$, which gives $`(6,6)`$ for $`9/2\le z<5`$. For $`l\ge6`$ we obtain $`z>5`$, a contradiction. If $`r=9/5`$, then $`z=5`$, and the inequalities $`(l-1)+(p-1)<10`$ and $`(l-1)+(q-1)<10`$ are strict. The inequality $`p-1>5`$ gives $`p\geq7`$ and $`q\geq7`$, so $`(l,p,q)=(4,7,7)`$.
 
 *Case 2: $`C(B)\ge1`$.* We have $`\varepsilon>1/5`$ and $`r<9/5`$, or $`\varepsilon=1/5`$ and the inequalities of Lemma 4 are strict. So Lemma 4 gives the following. If $`C(B)=1`$, then $`n\le14`$, and $`n\le10`$ if some edge lies in exactly one triangle. If $`C(B)=2`$, then $`n\le9`$. If $`C(B)\geq3`$, then $`n\le4`$, which is impossible, because a graph with four vertices has at most six edges. By Lemma 1, every edge lies in a triangle. So, if $`n\geq11`$, then $`C(B)=1`$, and every edge lies in at least two triangles. The searches of Section 3.3 finish the proof. ∎
 
@@ -269,7 +269,7 @@ This is the dissimilarity formula for the tree of blocks and cut vertices: the n
 
 ### 3.5 The members whose blocks are 2-trees, and the largest members
 
-In this section, $`1\le r<2`$, $`\varepsilon=2-r`$, and $`j`$ is the integer with $`a_{j-1}\le r<a_j`$. So $`j\ge2`$ and $`\frac1j<\varepsilon\le\frac1{j-1}`$. Let $`\sigma=j\varepsilon-1`$. Then $`0<\sigma\le\varepsilon`$ and $`\sigma\le\frac1{j-1}`$. The results of this section hold for all these $`r`$, also for $`r\ge9/5`$, and their proofs do not use a computer.
+In this section, $`1\le r<2`$, $`\varepsilon=2-r`$, and $`j`$ is the integer with $`a_{j-1}\le r\lt a_j`$. So $`j\ge2`$ and $`\frac1j<\varepsilon\le\frac1{j-1}`$. Let $`\sigma=j\varepsilon-1`$. Then $`0<\sigma\le\varepsilon`$ and $`\sigma\le\frac1{j-1}`$. The results of this section hold for all these $`r`$, also for $`r\ge9/5`$, and their proofs do not use a computer.
 
 A $`K_4`$-minor-free block with $`n\ge3`$ vertices has at most $`2n-3`$ edges, with equality only for 2-trees. So, by Lemma 3, every block of a $`K_4`$-minor-free graph in $`\mathcal F^{>}_{r}`$ is a 2-tree. ($`K_2`$ is not critical, because $`w(K_2)=1-r\le0=w(K_1)`$.)
 
@@ -280,13 +280,13 @@ A $`K_4`$-minor-free block with $`n\ge3`$ vertices has at most $`2n-3`$ edges, w
 
 If $`r=a_{j-1}`$, then these conditions hold if and only if $`b_1\geq j+1`$ and $`\sum_i(b_i-j)=2(j-1)`$. So, for $`r=a_{j-1}`$, the possible sequences $`(b_1-j,\dots,b_t-j)`$ are the partitions of the integer $`2(j-1)`$.
 
-*Proof.* Let $`T`$ be a 2-tree with $`b\ge3`$ vertices. Then $`w(T)=\varepsilon(b-1)-1`$. A connected proper minor of $`T`$ with $`k`$ vertices has at most $`2k-3`$ edges if $`2\le k<b`$, and equality is possible. It has at most $`2b-4`$ edges if $`k=b`$, and no edges if $`k=1`$. As $`\varepsilon\leq1`$, we obtain $`g(T)=\min\{\varepsilon,\ \varepsilon(b-1)-1\}`$. We have $`g(T)>0`$ if and only if $`b-1>1/\varepsilon`$, that is, $`b\ge j+1`$. For $`b=j+1`$, $`g(T)=\sigma`$. For $`b\ge j+2`$, $`g(T)=\varepsilon`$, because $`b-2\ge j>1/\varepsilon`$. By Theorem 1, $`F\in\mathcal F^{>}_{r}`$ if and only if $`W=\varepsilon(n-1)-t>2-\varepsilon`$ and $`W-g(T_1)\le2-\varepsilon`$, where $`T_1`$ is a block with $`b_1`$ vertices. These two inequalities are the conditions of the theorem.
+*Proof.* Let $`T`$ be a 2-tree with $`b\ge3`$ vertices. Then $`w(T)=\varepsilon(b-1)-1`$. A connected proper minor of $`T`$ with $`k`$ vertices has at most $`2k-3`$ edges if $`2\le k\lt b`$, and equality is possible. It has at most $`2b-4`$ edges if $`k=b`$, and no edges if $`k=1`$. As $`\varepsilon\leq1`$, we obtain $`g(T)=\min\{\varepsilon,\ \varepsilon(b-1)-1\}`$. We have $`g(T)>0`$ if and only if $`b-1>1/\varepsilon`$, that is, $`b\ge j+1`$. For $`b=j+1`$, $`g(T)=\sigma`$. For $`b\ge j+2`$, $`g(T)=\varepsilon`$, because $`b-2\ge j>1/\varepsilon`$. By Theorem 1, $`F\in\mathcal F^{>}_{r}`$ if and only if $`W=\varepsilon(n-1)-t>2-\varepsilon`$ and $`W-g(T_1)\le2-\varepsilon`$, where $`T_1`$ is a block with $`b_1`$ vertices. These two inequalities are the conditions of the theorem.
 
-If $`r=a_{j-1}`$, then $`\varepsilon=\frac1{j-1}`$ and $`\sigma=\varepsilon`$. So the two conditions in the theorem coincide, and they say that $`(j-1)(t+2)<n\le(j-1)(t+2)+1`$. So $`n-1=(j-1)(t+2)`$. As $`n-1=\sum_i(b_i-1)`$, this means that $`\sum_i(b_i-j)=2(j-1)`$. ∎
+If $`r=a_{j-1}`$, then $`\varepsilon=\frac1{j-1}`$ and $`\sigma=\varepsilon`$. So the two conditions in the theorem coincide, and they say that $`(j-1)(t+2)\lt n\le(j-1)(t+2)+1`$. So $`n-1=(j-1)(t+2)`$. As $`n-1=\sum_i(b_i-1)`$, this means that $`\sum_i(b_i-j)=2(j-1)`$. ∎
 
 **Theorem 4.** The maximum number of vertices of a graph in $`\mathcal F^{>}_{r}`$ is $`j\lfloor r/\sigma\rfloor+j+1`$, and the maximum number of vertices of a graph in $`\mathcal F^{\geq}_{r}`$ is $`j\lceil r/\sigma\rceil+1`$. Every connected graph with $`\lfloor r/\sigma\rfloor+1`$ blocks (for $`\mathcal F^{\geq}_{r}`$, $`\lceil r/\sigma\rceil`$ blocks), all of which are 2-trees with $`j+1`$ vertices, attains this maximum.
 
-*Proof.* Let $`F`$ be a connected graph with $`t`$ blocks, all of which are 2-trees with $`j+1`$ vertices. Then $`n(F)=tj+1`$, $`W=t\sigma`$, and $`g=\sigma`$. By Theorem 1, $`F\in\mathcal F^{>}_{r}`$ if and only if $`(t-1)\sigma\le r<t\sigma`$, that is, $`t=\lfloor r/\sigma\rfloor+1`$. In the same way, $`F\in\mathcal F^{\geq}_{r}`$ if and only if $`t=\lceil r/\sigma\rceil`$. It remains to prove the upper bounds. Let $`F\in\mathcal F^{>}_{r}`$ or $`F\in\mathcal F^{\geq}_{r}`$, and let $`N=n(F)-1`$.
+*Proof.* Let $`F`$ be a connected graph with $`t`$ blocks, all of which are 2-trees with $`j+1`$ vertices. Then $`n(F)=tj+1`$, $`W=t\sigma`$, and $`g=\sigma`$. By Theorem 1, $`F\in\mathcal F^{>}_{r}`$ if and only if $`(t-1)\sigma\le r\lt t\sigma`$, that is, $`t=\lfloor r/\sigma\rfloor+1`$. In the same way, $`F\in\mathcal F^{\geq}_{r}`$ if and only if $`t=\lceil r/\sigma\rceil`$. It remains to prove the upper bounds. Let $`F\in\mathcal F^{>}_{r}`$ or $`F\in\mathcal F^{\geq}_{r}`$, and let $`N=n(F)-1`$.
 
 For a block $`B`$ of $`F`$, let $`a=n(B)-1`$ and $`s(B)=w(B)-\frac{\sigma}ja`$. As $`\varepsilon=\frac{\sigma+1}j`$, we have $`s(B)=\frac aj-1+C(B)`$. If $`C(B)\ge1`$, then $`s(B)\ge\frac aj`$. Let $`C(B)=0`$. As $`w(B)>0`$, we have $`a>1/\varepsilon`$, so $`a\ge j`$. If $`B`$ is not a 2-tree, then $`a>j`$ by Lemma 5. So $`s(B)=0`$ if $`B`$ is a 2-tree with $`j+1`$ vertices, and $`s(B)\ge\frac1j`$ otherwise. By Theorem 1,
 
@@ -296,9 +296,9 @@ Let $`\varphi=r/\sigma-\lfloor r/\sigma\rfloor`$ and $`\psi=\lceil r/\sigma\rcei
 
 *Case 1: all blocks are 2-trees with $`j+1`$ vertices.* This case is done above.
 
-*Case 2: not all, but at least one of the blocks is a 2-tree with $`j+1`$ vertices.* Then $`g\le\sigma`$ and $`\sum_Bs(B)\ge\frac1j`$. By (5), $`N\le\frac{jr}\sigma+j-\frac1\sigma`$. As $`\frac1\sigma\ge j-1`$, we obtain $`N\le j\lfloor r/\sigma\rfloor+j\varphi+1<j\lfloor r/\sigma\rfloor+j+1`$. For $`F\in\mathcal F^{\geq}_{r}`$, we obtain $`N<j\lceil r/\sigma\rceil-j\psi+1\le j\lceil r/\sigma\rceil+1`$.
+*Case 2: not all, but at least one of the blocks is a 2-tree with $`j+1`$ vertices.* Then $`g\le\sigma`$ and $`\sum_Bs(B)\ge\frac1j`$. By (5), $`N\le\frac{jr}\sigma+j-\frac1\sigma`$. As $`\frac1\sigma\ge j-1`$, we obtain $`N\le j\lfloor r/\sigma\rfloor+j\varphi+1\lt j\lfloor r/\sigma\rfloor+j+1`$. For $`F\in\mathcal F^{\geq}_{r}`$, we obtain $`N\lt j\lceil r/\sigma\rceil-j\psi+1\le j\lceil r/\sigma\rceil+1`$.
 
-*Case 3: no block is a 2-tree with $`j+1`$ vertices, and $`C(B)=0`$ for some block $`B`$.* We show that some edge of $`B`$ lies in exactly one triangle. If $`B`$ is a 2-tree, then this holds for the edges at a vertex of degree 2. Otherwise, let $`P`$, $`x`$, and $`v`$ be as in Lemma 5. The inequalities of Lemma 5 and $`|L|\ge4`$ give $`3\varepsilon\le\varepsilon(|L|-1)<1`$, so $`|P|\ge5`$. So $`P`$ has two non-adjacent vertices of degree 2. As $`x`$ and $`v`$ are adjacent, one of these two vertices is not in $`\{x,v\}`$, and it also has degree 2 in $`B`$. The edges at this vertex lie in exactly one triangle of $`B`$. The contraction of such an edge deletes one vertex and two edges, so $`g\le g(B)\le2-r=\varepsilon`$. By (5) and $`r+\varepsilon=2`$, we obtain $`N\le\frac j\sigma(r+\varepsilon-\frac1j)=\frac{jr}\sigma+\frac{j\varepsilon-1}\sigma=\frac{jr}\sigma+1`$. As in Case 2, $`N<j\lfloor r/\sigma\rfloor+j+1`$, and for $`F\in\mathcal F^{\geq}_{r}`$ we have $`N<j\lceil r/\sigma\rceil+1`$.
+*Case 3: no block is a 2-tree with $`j+1`$ vertices, and $`C(B)=0`$ for some block $`B`$.* We show that some edge of $`B`$ lies in exactly one triangle. If $`B`$ is a 2-tree, then this holds for the edges at a vertex of degree 2. Otherwise, let $`P`$, $`x`$, and $`v`$ be as in Lemma 5. The inequalities of Lemma 5 and $`|L|\ge4`$ give $`3\varepsilon\le\varepsilon(|L|-1)<1`$, so $`|P|\ge5`$. So $`P`$ has two non-adjacent vertices of degree 2. As $`x`$ and $`v`$ are adjacent, one of these two vertices is not in $`\{x,v\}`$, and it also has degree 2 in $`B`$. The edges at this vertex lie in exactly one triangle of $`B`$. The contraction of such an edge deletes one vertex and two edges, so $`g\le g(B)\le2-r=\varepsilon`$. By (5) and $`r+\varepsilon=2`$, we obtain $`N\le\frac j\sigma(r+\varepsilon-\frac1j)=\frac{jr}\sigma+\frac{j\varepsilon-1}\sigma=\frac{jr}\sigma+1`$. As in Case 2, $`N\lt j\lfloor r/\sigma\rfloor+j+1`$, and for $`F\in\mathcal F^{\geq}_{r}`$ we have $`N\lt j\lceil r/\sigma\rceil+1`$.
 
 *Case 4: $`C(B)\ge1`$ for every block $`B`$.* The deletion of an edge gives $`g\le1`$. As $`W\ge\varepsilon N`$, we obtain $`\varepsilon N\le r+1=3-\varepsilon`$, so $`N\le\frac3\varepsilon-1<3j-1`$. The number $`r/\sigma=\frac{2-\varepsilon}{j\varepsilon-1}`$ decreases if $`\varepsilon`$ increases, and it is $`2j-3`$ for $`\varepsilon=\frac1{j-1}`$. So $`r/\sigma\ge2j-3`$. For $`\mathcal F^{>}_{r}`$, the claimed bound on $`N`$ is at least $`j(2j-2)`$. This is at least $`3j-1`$ if $`j\ge3`$, and for $`j=2`$ it is $`4`$, while $`N<5`$. For $`\mathcal F^{\geq}_{r}`$, the claimed bound on $`N`$ is at least $`j(2j-3)`$, which is at least $`3j-1`$ if $`j\ge3`$. Let $`j=2`$. If $`\varepsilon=1`$, then $`N<\frac3\varepsilon-1=2`$, which is impossible, because a block with $`C(B)\ge1`$ has at least four vertices. If $`\varepsilon<1`$, then $`r/\sigma>1`$, so the claimed bound is at least $`4`$, while $`N<5`$.
 
@@ -382,4 +382,4 @@ The third column of the table contains the number of the graphs $`F`$ of the pac
 | smaller than 9/5 | 5 | 10263795451635023421341 | 54 | 10263795451635023421395 |
 | smaller than 2 | none | 20 | 4 | 24 |
 
-For the property "at most $`r`$" with $`a_{j-1}\leq r<a_j`$, the number of the other class obstructions depends only on $`j`$. The number of the graphs $`F`$ increases quickly if $`r`$ approaches $`a_j`$. For example, it is about $`4.4\cdot10^{38}`$ for $`r=\frac{73}{49}`$, and it is 227 for $`r=\frac32`$.
+For the property "at most $`r`$" with $`a_{j-1}\leq r\lt a_j`$, the number of the other class obstructions depends only on $`j`$. The number of the graphs $`F`$ increases quickly if $`r`$ approaches $`a_j`$. For example, it is about $`4.4\cdot10^{38}`$ for $`r=\frac{73}{49}`$, and it is 227 for $`r=\frac32`$.
