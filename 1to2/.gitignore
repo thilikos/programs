@@ -1,0 +1,5 @@
+# files that the programs create
+__pycache__/
+
+# macOS
+.DS_Store

@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Programs: Obstructions for Minor-Closed Classes of Limiting Densities Below Two</title>
+<style>
+:root { color-scheme: light dark; --text: #1a1a1a; --soft: #555; --line: #ccc; --back: #fff; --code: #f3f4f6; --link: #0645ad; }
+@media (prefers-color-scheme: dark) { :root { --text: #e8e8e8; --soft: #aaa; --line: #444; --back: #161616; --code: #242424; --link: #8ab4f8; } }
+body { margin: 0; background: var(--back); color: var(--text); font: 17px/1.55 Charter, "Bitstream Charter", Cambria, "Times New Roman", serif; }
+main { max-width: 50rem; margin: 0 auto; padding: 2rem 1.2rem 4rem; }
+h1 { font-size: 1.65rem; line-height: 1.25; margin: 0 0 .4rem; }
+h2 { font-size: 1.25rem; margin: 2.2rem 0 .6rem; }
+p { margin: .7rem 0; }
+.soft { color: var(--soft); }
+a { color: var(--link); }
+code, pre { font-family: ui-monospace, Menlo, Consolas, monospace; font-size: .84em; }
+pre { background: var(--code); padding: .8rem 1rem; overflow-x: auto; line-height: 1.45; }
+.wide { overflow-x: auto; }
+table { border-collapse: collapse; width: 100%; font-size: .93em; }
+th, td { text-align: left; vertical-align: top; padding: .38rem .9rem .38rem 0; border-bottom: 1px solid var(--line); }
+th { font-weight: bold; }
+.n { text-align: right; font-variant-numeric: lining-nums tabular-nums; white-space: nowrap; }
+figure { margin: 1.4rem 0; }
+figure img { width: 100%; height: auto; background: #fff; display: block; }
+figcaption { font-size: .92em; margin-top: .6rem; }
+</style>
+</head>
+<body>
+<main>
+<h1>Programs for the paper &ldquo;Obstructions for Minor-Closed Classes of Limiting Densities Below Two&rdquo;</h1>
+<p class="soft">Antonios Kominatos, Reem Mahmoud, and Dimitrios M. Thilikos &middot; 28 December 2026</p>
+<!-- If the paper is online, add a link to it here, for example: <p><a href="...">The paper</a></p> -->
+
+<p>The <i>limiting density</i> of a minor-closed graph class is the limit of the maximum number of edges of an <i>n</i>-vertex graph in the class, divided by <i>n</i>. For a number <i>r</i> smaller than two, the paper determines the inclusion-minimal minor-closed classes whose limiting density is greater than <i>r</i>. They are called the <i>class obstructions</i> for <i>r</i>. The main program on this page describes all class obstructions for a given <i>r</i>. The other programs belong to single results and to one figure of the paper.</p>
+
+<ul>
+<li><a href="densities-below-two-programs.zip">All files in one archive</a> (zip)</li>
+<li><a href="documentation.pdf">Documentation</a> (PDF, 14 pages): definitions, use of the programs, the mathematics behind the main program with proofs, and the tests</li>
+<li><a href="LICENSE.txt">License</a>: the programs and the documentation are published under the MIT License</li>
+</ul>
+
+<h2>The programs</h2>
+<div class="wide">
+<table>
+<tr><th>Program</th><th>What it computes</th><th>Place in the paper</th></tr>
+<tr><td><a href="class_obstructions.py"><code>class_obstructions.py</code></a></td><td>the class obstructions for a given limiting density below two</td><td>Theorem 1.2, Theorem 5.7, and Figure 2</td></tr>
+<tr><td><a href="three_halves/enumerate_three_halves.py"><code>enumerate_three_halves.py</code></a></td><td>the 227 minor-minimal graphs of density greater than 3/2</td><td>Section 5.3 and Table 5</td></tr>
+<tr><td><a href="fans/fan_obstructions.py"><code>fan_obstructions.py</code></a></td><td>the minor-minimal graphs outside the class of all minors of fans</td><td>Theorem A.19</td></tr>
+<tr><td><a href="figure/densities_figure.py"><code>densities_figure.py</code></a></td><td>the figure of the limiting densities below, and the numbers behind its colors</td><td>Figure 2</td></tr>
+</table>
+</div>
+
+<h2>How to start</h2>
+<p>Download and unpack the archive. The main program needs only Python 3.10 or a later version.</p>
+<pre>python3 class_obstructions.py 3/2                  # limiting density at most 3/2
+python3 class_obstructions.py 3/2 --strict         # limiting density smaller than 3/2
+python3 class_obstructions.py 3/2 --graphs F.txt   # also writes the 227 graphs to F.txt</pre>
+<p>The programs in <code>three_halves/</code>, <code>fans/</code>, and <code>checks/</code> also need the package <a href="https://users.cecs.anu.edu.au/~bdm/nauty/">nauty</a> (the programs <code>geng</code> and <code>labelg</code>), and the programs in <code>three_halves/</code> and <code>checks/</code> need a C compiler.</p>
+<p>The description of the class obstructions is complete for every <i>r</i>&nbsp;&lt;&nbsp;9/5, and for the two properties &ldquo;smaller than 9/5&rdquo; and &ldquo;smaller than 2&rdquo;. For the other values of <i>r</i> from 9/5 to 2, the program does not compute the graphs <i>F</i> that are explained in the next section.</p>
+
+<h2>Results for some thresholds</h2>
+<p>The <i>density</i> of a graph is the number of its edges divided by the number of its vertices. For the property &ldquo;the limiting density is at most <i>r</i>&rdquo;, let <i>F</i> be a minor-minimal graph of density greater than <i>r</i>. For the property &ldquo;the limiting density is smaller than <i>r</i>&rdquo;, let <i>F</i> be a minor-minimal graph of density at least <i>r</i>. Each such graph <i>F</i> defines one class obstruction: the class of all minors of the graphs <i>k</i>&middot;<i>F</i> for <i>k</i>&nbsp;=&nbsp;1,&nbsp;2,&nbsp;3,&nbsp;&hellip;, where <i>k</i>&middot;<i>F</i> is the disjoint union of <i>k</i> copies of <i>F</i>. The documentation explains the other class obstructions.</p>
+<div class="wide">
+<table>
+<tr><th>Limiting density</th><th class="n">Graphs <i>F</i></th><th class="n">Other class obstructions</th><th class="n">All class obstructions</th></tr>
+<tr><td>smaller than 1</td><td class="n">1</td><td class="n">2</td><td class="n">3</td></tr>
+<tr><td>at most 1</td><td class="n">2</td><td class="n">2</td><td class="n">4</td></tr>
+<tr><td>at most 6/5</td><td class="n">3</td><td class="n">2</td><td class="n">5</td></tr>
+<tr><td>at most 5/4</td><td class="n">7</td><td class="n">2</td><td class="n">9</td></tr>
+<tr><td>at most 4/3</td><td class="n">21</td><td class="n">2</td><td class="n">23</td></tr>
+<tr><td>smaller than 3/2</td><td class="n">30</td><td class="n">3</td><td class="n">33</td></tr>
+<tr><td>at most 3/2</td><td class="n">227</td><td class="n">3</td><td class="n">230</td></tr>
+<tr><td>at most 8/5</td><td class="n">3&#8239;467&#8239;869</td><td class="n">3</td><td class="n">3&#8239;467&#8239;872</td></tr>
+<tr><td>smaller than 5/3</td><td class="n">190&#8239;299</td><td class="n">6</td><td class="n">190&#8239;305</td></tr>
+<tr><td>at most 5/3</td><td class="n">5&#8239;703&#8239;589</td><td class="n">7</td><td class="n">5&#8239;703&#8239;596</td></tr>
+<tr><td>smaller than 7/4</td><td class="n">1&#8239;421&#8239;217&#8239;248&#8239;258</td><td class="n">16</td><td class="n">1&#8239;421&#8239;217&#8239;248&#8239;274</td></tr>
+<tr><td>at most 7/4</td><td class="n">189&#8239;032&#8239;523&#8239;518&#8239;352</td><td class="n">18</td><td class="n">189&#8239;032&#8239;523&#8239;518&#8239;370</td></tr>
+<tr><td>smaller than 9/5</td><td class="n">10&#8239;263&#8239;795&#8239;451&#8239;635&#8239;023&#8239;421&#8239;341</td><td class="n">54</td><td class="n">10&#8239;263&#8239;795&#8239;451&#8239;635&#8239;023&#8239;421&#8239;395</td></tr>
+<tr><td>smaller than 2</td><td class="n">20</td><td class="n">4</td><td class="n">24</td></tr>
+</table>
+</div>
+
+<h2>The limiting densities as points of the plane</h2>
+<figure>
+<a href="figure/densities.pdf"><img src="figure/densities.png" width="1505" height="822" alt="The limiting densities x/y between 1 and 2 with y at most 50, drawn as points (x,y) between the lines x/y = 1 and x/y = 2. The points become darker towards the lines x/y = 3/2, 5/3, 7/4, and 9/5 from the left, and they are light again directly to the right of these lines."></a>
+<figcaption>Every limiting density <i>x</i>/<i>y</i> with 1&nbsp;&le;&nbsp;<i>x</i>/<i>y</i>&nbsp;&lt;&nbsp;2 and <i>y</i>&nbsp;&le;&nbsp;50, in lowest terms, is the point (<i>x</i>,&nbsp;<i>y</i>). The disks with a magenta outline are the accumulation points 2&nbsp;&minus;&nbsp;1/<i>j</i>. The small gray dots are the rational numbers that are not limiting densities. The color of a disk expresses the number of the graphs <i>F</i> for <i>r</i>&nbsp;=&nbsp;<i>x</i>/<i>y</i>, from light orange (few graphs) to dark brown (many graphs). The disks for <i>r</i>&nbsp;&ge;&nbsp;9/5 are white, because this number was not computed. Files: <a href="figure/densities.pdf">PDF</a>, <a href="figure/densities.tex">LaTeX</a>, and <a href="figure/densities-numbers.txt">the exact numbers</a>.</figcaption>
+</figure>
+
+<h2>All files</h2>
+<ul>
+<li><a href="class_obstructions.py"><code>class_obstructions.py</code></a>, with its data <a href="blocks.txt"><code>blocks.txt</code></a> and <a href="strict_two.txt"><code>strict_two.txt</code></a></li>
+<li>Tests of the main program: <a href="checks/tests.py"><code>checks/tests.py</code></a>, <a href="checks/build_blocks.py"><code>checks/build_blocks.py</code></a>, <a href="checks/blocks.c"><code>checks/blocks.c</code></a>, and <a href="checks/minimal.c"><code>checks/minimal.c</code></a></li>
+<li>The 227 graphs: <a href="three_halves/enumerate_three_halves.py"><code>three_halves/enumerate_three_halves.py</code></a>, <a href="three_halves/filter_graph6.c"><code>three_halves/filter_graph6.c</code></a>, and the graphs in the graph6 format, <a href="three_halves/three_halves.g6"><code>three_halves/three_halves.g6</code></a></li>
+<li>The fans: <a href="fans/fan_obstructions.py"><code>fans/fan_obstructions.py</code></a></li>
+<li>The figure: <a href="figure/densities_figure.py"><code>figure/densities_figure.py</code></a></li>
+<li>The documentation as a text file: <a href="README.md"><code>README.md</code></a></li>
+<li>The license: <a href="LICENSE.txt"><code>LICENSE.txt</code></a></li>
+</ul>
+</main>
+</body>
+</html>
